@@ -1,7 +1,7 @@
 
 # IP Address Counter
 
-A Go application that efficiently counts unique IPv4 addresses from a potentially very large file using concurrent processing and memory-efficient data structures.
+A Go application that efficiently counts unique IPv4 addresses from a potentially very large file (1Gb+) using concurrent processing and memory-efficient data structures.
 
 ## Table of Contents
 - [Project Structure](#project-structure)
